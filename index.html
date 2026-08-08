@@ -228,8 +228,21 @@
             </div>
 
 <script>
+    function stopAllSongs() {
+
+    document.querySelectorAll("audio").forEach(audio => {
+        audio.pause();
+        audio.currentTime = 0;
+    });
+
+    document.querySelectorAll("video").forEach(video => {
+        video.pause();
+        video.currentTime = 0;
+    });
+}
 
 function playSong() {
+    stopAllSongs() ;
     let audio = document.getElementById("kesariyaAudio");
     let video = document.getElementById("kesariyavideo");
 
@@ -304,6 +317,7 @@ function stopSong() {
             
            <script>
             function playSong1() {
+                stopAllSongs() ;
     let audio = document.getElementById("hukumAudio");
     let video = document.getElementById("hukumvideo");
 
@@ -377,6 +391,7 @@ function stopSong1() {
 <script>
             function playSong2() 
             {
+                stopAllSongs() ;
                 let audio = document.getElementById("tumhihoaudio");
                 let video = document.getElementById("tumhihoideo");
 
@@ -451,6 +466,7 @@ function stopSong1() {
          <script>
             function playSong3() 
             {
+                stopAllSongs() ;
                 let audio = document.getElementById("srivalliaudio");
                 let video = document.getElementById("srivallivideo");
 
@@ -524,6 +540,7 @@ function stopSong1() {
             <script>
             function playSong4() 
             {
+                stopAllSongs() ;
                 let audio = document.getElementById("buttabommaaudio");
                 let video = document.getElementById("buttabommavideo");
 
@@ -601,6 +618,7 @@ function stopSong1() {
      <script>
             function playSong5() 
             {
+                stopAllSongs() ;
                 let audio = document.getElementById("naatunaatuvideo");
                 let video = document.getElementById("naatunaatuaudio");
 
@@ -660,6 +678,7 @@ function stopSong1() {
             <script>
                  function playSong6() 
             {
+                stopAllSongs() ;
                 let audio = document.getElementById("samajavar");
                 audio.play();
                
@@ -705,6 +724,7 @@ function stopSong1() {
              <script>
                  function playSong7() 
             {
+                stopAllSongs() ;
                 let audio = document.getElementById("inthandham");
                 audio.play();
                
@@ -746,6 +766,7 @@ function stopSong1() {
             </div>
             <script>
                  function playOhSita() {
+                    stopAllSongs() ;
     const audio = document.getElementById("ohSitaAudio");
     audio.play();
 }
