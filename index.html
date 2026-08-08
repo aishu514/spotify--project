@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<!-- ===== Header ===== -->
+<header>
+    <div class="header-section">
+        <div class="logo">🎵 Spotify</div>
+
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#artists">Artists</a>
+            <a href="#trending">Trending</a>
+            <a href="#hits">Top Hits</a>
+        </nav>
+
+        <div class="searchbar">
+            <input class="search-input" type="text" placeholder="Search songs, artists or albums">
+        </div>
+
+        <div class="user-action">
+            <a href="#" class="playlist-icon">❤️</a>
+             <a href="#" class="profile-icon">👤</a>
+        </div>
+    </div>
+</header>
+<!-- ===== Hero Section ===== -->
+
+<section class="music-hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <h1 class="hero-title">
+                Feel the Beat, Live the Music
+            </h1>
+
+            <p class="hero-description">
+                Stream millions of songs, discover trending artists,
+                and enjoy your favorite playlists anytime, anywhere.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#trending" class="play-button">
+                    ▶ Play Now
+                </a>
+
+                <a href="#artists" class="browse-button">
+                    Browse Artists
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="child listening.jpg" alt="listening music">
+
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+
+
+<!-- ===== Artists Section ===== -->
+
+<section class="artists-section" id="artists">
+
+    <div class="section-container">
+
+        <h2 class="section-heading">
+            Popular Artists
+        </h2>
+
+        <div class="artists-grid">
+
+            <!-- Artist 1 -->
+
+            <div class="artist-card">
+
+                <div class="artist-image">
+
+                    <img src="SP Bala subramanyam.jpg" alt="SP Bala subramanyam">
+
+                </div>
+
+                <div class="artist-info">
+
+                    <h3 class="artist-name">
+                        SP Bala subramanyam
+                    </h3>
+
+                    <p class="artist-followers">
+                        25 Million Monthly Listeners
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Artist 2 -->
+
+            <div class="artist-card">
+
+                <div class="artist-image">
+
+                    <img src="sunithaimg.jpg" alt="Sunitha">
+
+                </div>
+
+                <div class="artist-info">
+
+                    <h3 class="artist-name">
+                        Shreya Ghoshal
+                    </h3>
+
+                    <p class="artist-followers">
+                        18 Million Monthly Listeners
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Artist 3 -->
+
+            <div class="artist-card">
+
+                <div class="artist-image">
+
+                    <img src="Anirudh Ravichander.jpg" alt="Anirudh Ravichander">
+
+                </div>
+
+                <div class="artist-info">
+
+                    <h3 class="artist-name">
+                        Anirudh Ravichander
+                    </h3>
+
+                    <p class="artist-followers">
+                        20 Million Monthly Listeners
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== Trending Songs Section ===== -->
+
+<section class="trending-section" id="trending">
+
+    <div class="section-container">
+
+        <h2 class="section-heading">
+            Trending Songs
+        </h2>
+
+        <div class="songs-grid">
+
+            <!-- Song 1 -->
+
+            <div class="song-card">
+
+                <div class="song-cover">
+                    
+                    <img  src="Kesariya_song_cover.jpg" alt="Kesariya" onclick="playSong()" >
+                </div>
+
+                <div class="song-info">
+
+                    <h3 class="song-title">
+                        Kesariya
+                    </h3>
+
+                    <p class="artist-label">
+                        Arijit Singh
+                    </p>
+
+                    <div class="song-meta">
+
+                        <span class="song-rating">
+                            ⭐ 4.9
+                        </span>
+
+                        <span class="song-duration">
+                            3:12
+                        </span>
+
+                    </div>
+                    <div>
+                        <div class="hit-info">
+
+                            <video id="kesariyavideo" width="300" height="170">
+                              <source src="videoplay(1).mp4" type="video/mp4"></video>
+
+                                 <audio id="kesariyaAudio" src="kesariyasong.mp3"></audio>
+                        </div>
+                        <div>
+                            <button class="play-song-btn" onclick="playSong()">▶ Play </button>
+
+                                 <button class="stop-song-btn" onclick="stopSong()">  ⏹ Stop </button>
+                        </div>
+                    </div>
+                    
+                  
+
+                </div>
+
+            </div>
+
+<script>
+
+function playSong() {
+    let audio = document.getElementById("kesariyaAudio");
+    let video = document.getElementById("kesariyavideo");
+
+    audio.play();
+    video.play();
+}
+
+function stopSong() {
+    let audio = document.getElementById("kesariyaAudio");
+    let video = document.getElementById("kesariyavideo");
+
+    audio.pause();
+    audio.currentTime = 0;
+
+    video.pause();
+    video.currentTime = 0;
+}
+
+</script>
+
+
+            <!-- Song 2 -->
+
+            <div class="song-card">
+
+                <div class="song-cover">
+                    <img src="Hukumsong.jpg" alt="Hukum" onclick="playSong1()">
+                </div>
+
+                <div class="song-info">
+
+                    <h3 class="song-title">
+                        Hukum
+                    </h3>
+
+                    <p class="artist-label">
+                        Anirudh Ravichander
+                    </p>
+
+                    <div class="song-meta">
+
+                        <span class="song-rating">
+                            ⭐ 4.8
+                        </span>
+
+                        <span class="song-duration">
+                            3:45
+                        </span>
+
+                    </div>
+
+                </div>
+                    <div>
+                        <div class="hit-info">
+
+                            <video id="hukumvideo" width="300" height="170">
+                              <source src="hukumvideo.mp4" type="video/mp4"></video>
+
+                                 <audio id="hukumAudio" src="hukumsong.mp3"></audio>
+
+                        </div>
+                        <div>
+                            <button class="play-song-btn" onclick="playSong1()">▶ Play </button>
+
+                                 <button class="stop-song-btn" onclick="stopSong1()">  ⏹ Stop </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            
+           <script>
+            function playSong1() {
+    let audio = document.getElementById("hukumAudio");
+    let video = document.getElementById("hukumvideo");
+
+    audio.play();
+    video.play();
+}
+
+function stopSong1() {
+    let audio = document.getElementById("hukumAudio");
+    let video = document.getElementById("hukumvideo");
+
+    audio.pause();
+    audio.currentTime = 0;
+
+    video.pause();
+    video.currentTime = 0;
+}
+           </script>
+
+
+            <!-- Song 3 -->
+
+            <div class="song-card">
+
+                <div class="song-cover">
+                    <img src="tumhiho.jpg" alt="Tum Hi Ho" onclick="playSong2()">
+                </div>
+
+                <div class="song-info">
+
+                    <h3 class="song-title">
+                        Tum Hi Ho
+                    </h3>
+
+                    <p class="artist-label">
+                        Arijit Singh
+                    </p>
+
+                    <div class="song-meta">
+
+                        <span class="song-rating">
+                            ⭐ 4.9
+                        </span>
+
+                        <span class="song-duration">
+                            4:08
+                        </span>
+
+                    </div>
+
+                   <div>
+                    <div class="hit-info">
+
+                            <video id="tumhihoideo" width="300" height="170">
+                              <source src="tumhihoideo.mp4" type="video/mp4"></video>
+
+                                 <audio id="tumhihoaudio" src="tumhihoaudio.mp3"></audio>
+
+                        </div>
+                        <div>
+                            <button class="play-song-btn" onclick="playSong2()">▶ Play </button>
+
+                                 <button class="stop-song-btn" onclick="stopSong2()">  ⏹ Stop </button>
+
+                        </div>
+                   </div>
+
+                </div>
+
+            </div>
+<script>
+            function playSong2() 
+            {
+                let audio = document.getElementById("tumhihoaudio");
+                let video = document.getElementById("tumhihoideo");
+
+                audio.play();
+                video.play();
+            }
+
+            function stopSong2() 
+            {
+                let audio = document.getElementById("tumhihoaudio");
+                let video = document.getElementById("tumhihoideo");
+
+               audio.pause();
+             audio.currentTime = 0;
+
+              video.pause();
+              video.currentTime = 0;
+            }
+</script>
+
+            <!-- Song 4 -->
+
+            <div class="song-card">
+
+                <div class="song-cover">
+                    <img src="srivallisong.jpg" alt="Srivalli" onclick="playSong3()">
+                </div>
+
+                <div class="song-info">
+
+                    <h3 class="song-title">
+                        Srivalli
+                    </h3>
+
+                    <p class="artist-label">
+                        Sid Sriram
+                    </p>
+
+                    <div class="song-meta">
+
+                        <span class="song-rating">
+                            ⭐ 4.8
+                        </span>
+
+                        <span class="song-duration">
+                            3:28
+                        </span>
+
+                    </div>
+
+                <div>
+                    <div class="hit-info">
+
+                            <video id="srivallivideo" width="300" height="170">
+                              <source src="srivallivideo.mp4" type="video/mp4"></video>
+
+                                 <audio id="srivalliaudio" src="srivalliaudio.mp3"></audio>
+
+                        </div>
+                        <div>
+                            <button class="play-song-btn" onclick="playSong3()">▶ Play </button>
+
+                                 <button class="stop-song-btn" onclick="stopSong3()">  ⏹ Stop </button>
+
+                        </div>
+                </div>
+
+                </div>
+
+            </div>
+
+         <script>
+            function playSong3() 
+            {
+                let audio = document.getElementById("srivalliaudio");
+                let video = document.getElementById("srivallivideo");
+
+                audio.play();
+                video.play();
+            }
+
+            function stopSong3() 
+            {
+                let audio = document.getElementById("srivalliaudio");
+                let video = document.getElementById("srivallivideo");
+
+               audio.pause();
+             audio.currentTime = 0;
+
+              video.pause();
+              video.currentTime = 0;
+            }
+</script>   
+
+            <!-- Song 5 -->
+
+            <div class="song-card">
+
+                <div class="song-cover">
+                    <img src="buttabomma.avif" alt="Butta Bomma" onclick="playSong4()">
+                </div>
+
+                <div class="song-info">
+
+                    <h3 class="song-title">
+                        Butta Bomma
+                    </h3>
+
+                    <p class="artist-label">
+                        Armaan Malik
+                    </p>
+
+                    <div class="song-meta">
+
+                        <span class="song-rating">
+                            ⭐ 4.7
+                        </span>
+
+                        <span class="song-duration">
+                            3:40
+                        </span>
+
+                    </div>
+
+                    <div>
+                        <div class="hit-info">
+
+                            <video id="buttabommavideo" width="300" height="170">
+                              <source src="buttabomma video.mp4" type="video/mp4"></video>
+
+                                 <audio id="buttabommaaudio" src="buttabomma audio.mp3"></audio>
+
+                        </div>
+                        <div>
+                            <button class="play-song-btn" onclick="playSong4()">▶ Play </button>
+
+                                 <button class="stop-song-btn" onclick="stopSong4()">  ⏹ Stop </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <script>
+            function playSong4() 
+            {
+                let audio = document.getElementById("buttabommaaudio");
+                let video = document.getElementById("buttabommavideo");
+
+                audio.play();
+                video.play();
+            }
+
+            function stopSong4() 
+            {
+                let audio = document.getElementById("buttabommaaudio");
+                let video = document.getElementById("buttabommavideo");
+
+               audio.pause();
+             audio.currentTime = 0;
+
+              video.pause();
+              video.currentTime = 0;
+            }
+</script>   
+
+            <!-- Song 6 -->
+
+            <div class="song-card">
+
+                <div class="song-cover">
+                    <img src="Nattu Nattu.jpg" alt="Naatu Naatu" onclick="playSong5()">
+                </div>
+
+                <div class="song-info">
+
+                    <h3 class="song-title">
+                        Naatu Naatu
+                    </h3>
+
+                    <p class="artist-label">
+                        Rahul Sipligunj
+                    </p>
+
+                    <div class="song-meta">
+
+                        <span class="song-rating">
+                            ⭐ 5.0
+                        </span>
+
+                        <span class="song-duration">
+                            3:34
+                        </span>
+
+                    </div>
+
+                   <div>
+                    <div class="hit-info">
+
+                            <video id="naatunaatuvideo" width="300" height="170">
+                              <source src="nattu nattu video.mp4" type="video/mp4"></video>
+
+                                 <audio id="naatunaatuaudio" src="nattu nattu audio.mp3"></audio>
+
+                        </div>
+                        <div>
+                            <button class="play-song-btn" onclick="playSong5()">▶ Play </button>
+
+                                 <button class="stop-song-btn" onclick="stopSong5()">  ⏹ Stop </button>
+
+                        </div>
+                   </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+     <script>
+            function playSong5() 
+            {
+                let audio = document.getElementById("naatunaatuvideo");
+                let video = document.getElementById("naatunaatuaudio");
+
+                audio.play();
+                video.play();
+            }
+
+            function stopSong5() 
+            {
+                let audio = document.getElementById("naatunaatuaudio");
+                let video = document.getElementById("naatunaatuvideo");
+
+               audio.pause();
+             audio.currentTime = 0;
+
+              video.pause();
+              video.currentTime = 0;
+            }
+</script>  
+    
+
+</section>
+<!-- ===== Top Hits Section ===== -->
+
+<section class="top-hits-section" id="hits">
+
+    <div class="section-container">
+
+        <h2 class="section-heading">
+            Top Telugu Hits
+        </h2>
+
+        <div class="top-hits-grid">
+
+            <!-- Hit 1 -->
+
+            <div class="hit-card">
+
+                <div class="hit-cover">
+                    <img src="images/samajavaragamana.jpg" alt="Samajavaragamana">
+                </div>
+
+                <div class="hit-info">
+
+                    <h3 class="hit-title">Samajavaragamana</h3>
+
+                    <p class="hit-artist">Sid Sriram</p>
+                    <audio id="samajavar" src="samajavar audio.mp3"></audio>
+                    <button class="play-song-btn" onclick="playSong6()">
+                        ▶ Listen Now</button>
+                      <button class="stop-song-btn" onclick="stopSong6()" >
+                        ▶Stop
+                      </button>
+                </div>
+
+            </div>
+            <script>
+                 function playSong6() 
+            {
+                let audio = document.getElementById("samajavar");
+                audio.play();
+               
+            }
+               function stopSong6() 
+               {
+
+               let audio = document.getElementById("samajavar");
+   
+
+                 audio.pause();
+                audio.currentTime = 0;
+ 
+                }
+            </script>
+            
+
+            <!-- Hit 2 -->
+
+            <div class="hit-card">
+
+                <div class="hit-cover">
+                    <img src="images/inthandham.jpg" alt="Inthandham">
+                </div>
+
+                <div class="hit-info">
+
+                    <h3 class="hit-title">Inthandham</h3>
+
+                    <p class="hit-artist">S. P. B. Charan</p>
+
+                    <audio id="inthandham" src="inthandham audio.mp3"></audio>
+                    <button class="play-song-btn" onclick="playSong7()">
+                        ▶ Listen Now</button>
+                      <button class="stop-song-btn" onclick="stopSong7()" >
+                        ▶Stop
+                      </button>
+
+                </div>
+
+            </div>
+
+             <script>
+                 function playSong7() 
+            {
+                let audio = document.getElementById("inthandham");
+                audio.play();
+               
+            }
+               function stopSong7() 
+               {
+
+               let audio = document.getElementById("inthandham");
+   
+
+                 audio.pause();
+                audio.currentTime = 0;
+ 
+                }
+            </script>
+            <!-- Hit 3 -->
+
+            <div class="hit-card">
+
+                <div class="hit-cover">
+                    <img src="images/ohsitaheyrama.jpg" alt="Oh Sita Hey Rama">
+                </div>
+
+                <div class="hit-info">
+
+                    <h3 class="hit-title">Oh Sita Hey Rama</h3>
+
+                    <p class="hit-artist">SPB Charan & Ramya Behara</p>
+                   <audio id="ohSitaAudio" src="ytmp3free.cc_oh-sita-hey-rama-video-song-sita-ramam-telugu-dulquer-vishal-hanu-raghavapudi-youtubemp3free.org.mp3"></audio>
+                    <button class="play-song-btn" onclick="playOhSita()">
+                        ▶ Listen Now</button>
+                      <button class="stop-song-btn" onclick="stopOhSita()" >
+                        ▶Stop
+                      </button>
+                    
+
+                </div>
+
+            </div>
+            <script>
+                 function playOhSita() {
+    const audio = document.getElementById("ohSitaAudio");
+    audio.play();
+}
+
+function stopOhSita() {
+    const audio = document.getElementById("ohSitaAudio");
+    audio.pause();
+    audio.currentTime = 0;
+}  
+            </script>
+            
+                 
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== Footer Section ===== -->
+
+<footer class="music-footer">
+
+    <div class="footer-container">
+
+        <!-- About -->
+
+        <div class="footer-column">
+
+            <h3 class="footer-title">MusicWave</h3>
+
+            <p class="footer-description">
+                MusicWave is your ultimate music destination.
+                Stream millions of songs, discover trending artists,
+                and enjoy your favorite playlists anytime, anywhere.
+            </p>
+
+        </div>
+
+        <!-- Explore -->
+
+        <div class="footer-column">
+
+            <h3 class="footer-title">Explore</h3>
+
+            <ul class="footer-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#artists">Artists</a></li>
+                <li><a href="#trending">Trending Songs</a></li>
+                <li><a href="#hits">Top Hits</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Support -->
+
+        <div class="footer-column">
+
+            <h3 class="footer-title">Support</h3>
+
+            <ul class="footer-links">
+
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Premium</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Contact -->
+
+        <div class="footer-column">
+
+            <h3 class="footer-title">Contact</h3>
+
+            <p>📧 support@musicwave.com</p>
+            <p>📞 +91 98765 43210</p>
+            <p>📍 Bengaluru, India</p>
+
+            <div class="social-icons">
+
+                <a href="#">🎵</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 MusicWave. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
